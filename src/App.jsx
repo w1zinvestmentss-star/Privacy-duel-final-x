@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 /* ====== Your exact question set (unchanged) ====== */
 const questions = [
   {
-    question: "Name the different types of privacy breaches according to the Information Privacy Commisionner (IPC)",
+    question: "Name the different types of privacy breaches according to the Information Privacy Commissioner (IPC)",
     answers: [
       { text: "Personal health information was disclosed without authority. (I.e. Misdirected Faxes, documents, etc.)", points: 30 },
       { text: "Personal health information was used without authority. (I.e. Unauthorized Access)", points: 25 },
@@ -24,13 +24,13 @@ const questions = [
     ],
   },
   {
-    question: "You have been notified by a patient that they recieved the discharge records belonging to another patient. What are some steps to take?",
+    question: "You have been notified by a patient that they received the discharge records belonging to another patient. What are some steps to take?",
     answers: [
       { text: "Apologize!", points: 30 },
-      { text: "Ask the patient to return the records that they recieved in error", points: 25 },
-      { text: "Arrange the for them to recieve the records they need", points: 20 },
+      { text: "Ask the patient to return the records that they received in error", points: 25 },
+      { text: "Arrange the for them to receive the records they need", points: 20 },
       { text: "Notify the patients impacted by the breach", points: 15 },
-      { text: "Destory records given in error/ensure the other patient has the correct records", points: 10 },
+      { text: "Appropriately Destroy records given in error/ensure the other patient has the correct records", points: 10 },
     ],
   },
 ];
