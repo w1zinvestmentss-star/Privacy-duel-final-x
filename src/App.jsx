@@ -41,7 +41,7 @@ const fastDucketsQuestions = [
     question: "Common ways to mitigate breaches",
     answers: [
       { text: "Ensure you are giving the correct discharge records to the patient", points: 40, keywords: ["correct discharge records", "discharge"] },
-      { text: "Double-check Fax numbers/emails addresses/information", points: 25, keywords: ["double-check", "double check" "check fax", "check email"] },
+      { text: "Double-check Fax numbers/emails addresses/information", points: 25, keywords: ["double-check", "double check", "email address", "check fax", "check email"] },
       { text: "Lock Computer/Workstation/WOW", points: 20, keywords: ["lock computer", "lock screen", "workstation"] },
       { text: "Use blind copy/bcc field when sending emails", points: 15, keywords: ["bcc", "blind copy"] },
     ],
@@ -50,7 +50,7 @@ const fastDucketsQuestions = [
     question: "What's are some ways to report a breach?",
     answers: [
       { text: "Contact your Manager", points: 50, keywords: ["Manager", "Supervisor","jpeg"] },
-      { text: "Contact the Privacy Department/Office", points: 30, keywords: ["Privacy Department/Office","Call Privacy"] },
+      { text: "Contact the Privacy Department", points: 30, keywords: ["Privacy Department", "Privacy Office", "Call Privacy"] },
       { text: "Complete a SAFETY Report", points: 20, keywords: ["Safety Report", "SAFETY"] },
     ],
   },
